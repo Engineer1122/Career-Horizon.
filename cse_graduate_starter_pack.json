@@ -1,0 +1,186 @@
+{
+    "goals": [
+        {
+            "id": "goal_cse_1",
+            "title": "Select CSE Specialization Path",
+            "category": "Technical Skill",
+            "priority": "high",
+            "date": "2026-06-25",
+            "column": "inprogress",
+            "milestone": true,
+            "desc": "Research and choose between: 1) Embedded Systems / Firmware, 2) Cloud Infrastructure / DevOps, or 3) Backend / Distributed Systems Developer.",
+            "subtasks": [
+                {
+                    "id": "sub_cse_1_1",
+                    "text": "Compare embedded engineering vs cloud/backend job availability",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_1_2",
+                    "text": "Review university coursework strengths (e.g. digital design, operating systems, microprocessors)",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_1_3",
+                    "text": "Select one primary path to focus study and portfolio projects",
+                    "checked": false
+                }
+            ]
+        },
+        {
+            "id": "goal_cse_2",
+            "title": "Data Structures & Algorithms (Interview Prep)",
+            "category": "Technical Skill",
+            "priority": "high",
+            "date": "2026-08-15",
+            "column": "todo",
+            "milestone": false,
+            "desc": "Review fundamental computer science topics essential for engineering technical screens.",
+            "subtasks": [
+                {
+                    "id": "sub_cse_2_1",
+                    "text": "Master Arrays, Hashing, and Linked Lists",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_2_2",
+                    "text": "Practice Trees, Graphs, and Recursion",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_2_3",
+                    "text": "Study Time/Space Complexity (Big O Notation)",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_2_4",
+                    "text": "Solve 50 curated LeetCode Easy & Medium problems",
+                    "checked": false
+                }
+            ]
+        },
+        {
+            "id": "goal_cse_3",
+            "title": "Build Specialized CSE Portfolio Project",
+            "category": "Project",
+            "priority": "high",
+            "date": "2026-07-20",
+            "column": "todo",
+            "milestone": true,
+            "desc": "Create a project showing hardware-software integration or systems programming (e.g., an IoT smart monitor, a custom network protocol client/server, or a lightweight operating system shell in C/C++/Rust).",
+            "subtasks": [
+                {
+                    "id": "sub_cse_3_1",
+                    "text": "Select project scope and write architectural design block diagram",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_3_2",
+                    "text": "Implement core code and push clean commits to GitHub",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_3_3",
+                    "text": "Write a professional README.md explaining hardware/software design choices",
+                    "checked": false
+                }
+            ]
+        },
+        {
+            "id": "goal_cse_4",
+            "title": "Build Graduate Resume & Portfolio Site",
+            "category": "Job Hunting",
+            "priority": "high",
+            "date": "2026-07-05",
+            "column": "todo",
+            "milestone": false,
+            "desc": "Format resume to highlight Computer System Engineering degree, engineering capstone project, and technical skills (C, C++, Assembly, OS, Linux, Networking).",
+            "subtasks": [
+                {
+                    "id": "sub_cse_4_1",
+                    "text": "Structure resume with clear headings and STAR-format project descriptions",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_4_2",
+                    "text": "Create or update LinkedIn profile (headline, summary, academic projects)",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_4_3",
+                    "text": "Publish a simple portfolio website (GitHub Pages) linking to code repos",
+                    "checked": false
+                }
+            ]
+        },
+        {
+            "id": "goal_cse_5",
+            "title": "AWS Certified Cloud Practitioner (Optional)",
+            "category": "Certification",
+            "priority": "medium",
+            "date": "2026-08-30",
+            "column": "backlog",
+            "milestone": true,
+            "desc": "Learn cloud systems concepts. Highly beneficial if choosing the Cloud Infrastructure/DevOps career track.",
+            "subtasks": [
+                {
+                    "id": "sub_cse_5_1",
+                    "text": "Complete AWS cloud practitioner study guide",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_5_2",
+                    "text": "Pass mock exams with score above 85%",
+                    "checked": false
+                }
+            ]
+        },
+        {
+            "id": "goal_cse_6",
+            "title": "Secure and Pass First Technical Interview",
+            "category": "Job Hunting",
+            "priority": "high",
+            "date": "2026-09-30",
+            "column": "backlog",
+            "milestone": true,
+            "desc": "Track applications, network with engineering leads, and clear initial phone screen stages.",
+            "subtasks": [
+                {
+                    "id": "sub_cse_6_1",
+                    "text": "Apply to 20 entry-level or graduate engineering roles",
+                    "checked": false
+                },
+                {
+                    "id": "sub_cse_6_2",
+                    "text": "Conduct 2 mock technical interviews with peers or mentors",
+                    "checked": false
+                }
+            ]
+        }
+    ],
+    "jobs": [
+        {
+            "id": "job_cse_1",
+            "role": "Graduate Software Engineer (Systems)",
+            "company": "Network Solutions Inc.",
+            "date": "2026-06-18",
+            "salary": "$85,000/yr",
+            "status": "wishlist",
+            "nextaction": "Customize resume with networking capstone project & apply",
+            "notes": "Spotted on LinkedIn. Looking for graduates with knowledge of TCP/IP, Linux socket programming, and C++."
+        },
+        {
+            "id": "job_cse_2",
+            "role": "Associate Embedded Systems Engineer",
+            "company": "Smart Devices Corp",
+            "date": "2026-06-18",
+            "salary": "$90,000/yr",
+            "status": "wishlist",
+            "nextaction": "Connect with alumni engineers working here to ask about firmware team culture",
+            "notes": "Builds medical and IoT sensors. Requires microcontroller familiarity (ARM Cortex, ESP32) and C programming."
+        }
+    ],
+    "settings": {
+        "theme": "emerald"
+    }
+}
